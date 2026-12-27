@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "speakai-71f81",
+          "appId": "1:660282770461:android:82463f7c63d767269532f4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "speakai-71f81",
+          "configurations": {
+            "android": "1:660282770461:android:82463f7c63d767269532f4",
+            "ios": "1:660282770461:ios:e0aa449f6ad0cb779532f4",
+            "macos": "1:660282770461:ios:e0aa449f6ad0cb779532f4",
+            "web": "1:660282770461:web:73313882f2559f149532f4",
+            "windows": "1:660282770461:web:1825b5e88813c1769532f4"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

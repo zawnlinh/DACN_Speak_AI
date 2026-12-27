@@ -1,0 +1,98 @@
+
+[
+  {"topicId":"topic_1","title":"Chào hỏi cơ bản","sentence":"Hello, how are you?"},
+  {"topicId":"topic_1","title":"Giới thiệu bản thân","sentence":"My name is peter. Nice to meet you."},
+  {"topicId":"topic_1","title":"Hỏi thăm sức khỏe","sentence":"How have you been lately?"},
+  {"topicId":"topic_1","title":"Cảm ơn và xin lỗi","sentence":"Thank you so much for your help."},
+  {"topicId":"topic_1","title":"Tạm biệt","sentence":"See you again tomorrow."},
+
+  {"topicId":"topic_2","title":"Tại sân bay","sentence":"Where is the boarding gate?"},
+  {"topicId":"topic_2","title":"Đặt phòng khách sạn","sentence":"I would like to book a hotel room."},
+  {"topicId":"topic_2","title":"Hỏi đường","sentence":"How can I get to the city center?"},
+  {"topicId":"topic_2","title":"Tại nhà ga","sentence":"When does the next train leave?"},
+  {"topicId":"topic_2","title":"Du lịch và tham quan","sentence":"I would like to visit the famous museum."},
+
+  {"topicId":"topic_3","title":"Giới thiệu công việc","sentence":"I work as a software engineer."},
+  {"topicId":"topic_3","title":"Trao đổi với đồng nghiệp","sentence":"Could you help me with this task?"},
+  {"topicId":"topic_3","title":"Cuộc họp","sentence":"Let's start the meeting now."},
+  {"topicId":"topic_3","title":"Báo cáo công việc","sentence":"I have finished the weekly report."},
+  {"topicId":"topic_3","title":"Lịch làm việc","sentence":"I have a meeting at nine tomorrow."},
+
+  {"topicId":"topic_4","title":"Đặt bàn","sentence":"I would like to reserve a table for two."},
+  {"topicId":"topic_4","title":"Gọi món ăn","sentence":"Can I see the menu, please?"},
+  {"topicId":"topic_4","title":"Hỏi thành phần món ăn","sentence":"Does this dish contain seafood?"},
+  {"topicId":"topic_4","title":"Yêu cầu phục vụ","sentence":"Could I have a glass of water, please?"},
+  {"topicId":"topic_4","title":"Thanh toán hóa đơn","sentence":"Could we have the bill, please?"},
+
+  {"topicId":"topic_5","title":"Giới thiệu trường học","sentence":"I study at a university in Vietnam."},
+  {"topicId":"topic_5","title":"Môn học yêu thích","sentence":"My favorite subject is English."},
+  {"topicId":"topic_5","title":"Hỏi bài giáo viên","sentence":"Could you explain this lesson again?"},
+  {"topicId":"topic_5","title":"Làm bài tập","sentence":"I need to finish my homework tonight."},
+  {"topicId":"topic_5","title":"Hoạt động ngoại khóa","sentence":"I joined the English speaking club."},
+
+  {"topicId":"topic_6","title":"Hỏi giá sản phẩm","sentence":"How much does this shirt cost?"},
+  {"topicId":"topic_6","title":"Chọn kích cỡ","sentence":"Do you have this in a larger size?"},
+  {"topicId":"topic_6","title":"Mặc cả","sentence":"Could you give me a better price?"},
+  {"topicId":"topic_6","title":"Thanh toán","sentence":"Can I pay by credit card?"},
+  {"topicId":"topic_6","title":"Đổi trả hàng","sentence":"I would like to exchange this item."},
+
+  {"topicId":"topic_7","title":"Giới thiệu gia đình","sentence":"There are four people in my family."},
+  {"topicId":"topic_7","title":"Nói về bố mẹ","sentence":"My parents are very kind and supportive."},
+  {"topicId":"topic_7","title":"Anh chị em","sentence":"I have one younger brother."},
+  {"topicId":"topic_7","title":"Sinh hoạt gia đình","sentence":"We usually have dinner together."},
+  {"topicId":"topic_7","title":"Kế hoạch cuối tuần","sentence":"I am going to visit my grandparents."},
+
+  {"topicId":"topic_8","title":"Mô tả triệu chứng","sentence":"I have a headache and a sore throat."},
+  {"topicId":"topic_8","title":"Đặt lịch khám","sentence":"I would like to make an appointment."},
+  {"topicId":"topic_8","title":"Tại hiệu thuốc","sentence":"Do you have any medicine for a cough?"},
+  {"topicId":"topic_8","title":"Thói quen lành mạnh","sentence":"I try to exercise every morning."},
+  {"topicId":"topic_8","title":"Lời khuyên sức khỏe","sentence":"You should get enough sleep every night."},
+
+  {"topicId":"topic_9","title":"Hỏi thời tiết","sentence":"What's the weather like today?"},
+  {"topicId":"topic_9","title":"Trời nắng","sentence":"It is sunny and warm outside."},
+  {"topicId":"topic_9","title":"Trời mưa","sentence":"It looks like it is going to rain."},
+  {"topicId":"topic_9","title":"Dự báo thời tiết","sentence":"The forecast says it will be cloudy tomorrow."},
+  {"topicId":"topic_9","title":"Các mùa trong năm","sentence":"Autumn is my favorite season."},
+
+  {"topicId":"topic_10","title":"Giới thiệu bản thân","sentence":"I am a hardworking and responsible person."},
+  {"topicId":"topic_10","title":"Kinh nghiệm làm việc","sentence":"I have two years of work experience."},
+  {"topicId":"topic_10","title":"Điểm mạnh bản thân","sentence":"My greatest strength is problem solving."},
+  {"topicId":"topic_10","title":"Mục tiêu nghề nghiệp","sentence":"I want to develop my professional skills."},
+  {"topicId":"topic_10","title":"Kết thúc phỏng vấn","sentence":"Thank you for giving me this opportunity."},
+
+  {"topicId":"topic_11","title":"Gọi điện thoại","sentence":"Hello, may I speak to Mr. Smith?"},
+  {"topicId":"topic_11","title":"Để lại lời nhắn","sentence":"Could you please leave a message?"},
+  {"topicId":"topic_11","title":"Nghe điện thoại","sentence":"Sorry, I cannot hear you clearly."},
+  {"topicId":"topic_11","title":"Gọi video","sentence":"Can we have a video call later?"},
+  {"topicId":"topic_11","title":"Kết thúc cuộc gọi","sentence":"I will call you back later."},
+
+  {"topicId":"topic_12","title":"Làm quen bạn mới","sentence":"Would you like to be friends?"},
+  {"topicId":"topic_12","title":"Sở thích cá nhân","sentence":"I enjoy reading books and listening to music."},
+  {"topicId":"topic_12","title":"Mời bạn đi chơi","sentence":"Would you like to go out this weekend?"},
+  {"topicId":"topic_12","title":"Kể chuyện vui","sentence":"We had a wonderful time together."},
+  {"topicId":"topic_12","title":"Giữ liên lạc","sentence":"Let's keep in touch."},
+
+  {"topicId":"topic_13","title":"Thiết bị công nghệ","sentence":"I use my laptop for studying and working."},
+  {"topicId":"topic_13","title":"Ứng dụng di động","sentence":"This application is easy to use."},
+  {"topicId":"topic_13","title":"Internet","sentence":"The internet connection is very slow today."},
+  {"topicId":"topic_13","title":"Trí tuệ nhân tạo","sentence":"Artificial intelligence is changing our lives."},
+  {"topicId":"topic_13","title":"Bảo mật thông tin","sentence":"You should protect your personal information."},
+
+  {"topicId":"topic_14","title":"Thể loại âm nhạc","sentence":"I enjoy listening to pop music."},
+  {"topicId":"topic_14","title":"Ca sĩ yêu thích","sentence":"My favorite singer has a beautiful voice."},
+  {"topicId":"topic_14","title":"Chơi nhạc cụ","sentence":"I can play the guitar."},
+  {"topicId":"topic_14","title":"Đi xem hòa nhạc","sentence":"The concert starts at seven tonight."},
+  {"topicId":"topic_14","title":"Âm nhạc và cảm xúc","sentence":"Music always makes me feel happy."},
+
+  {"topicId":"topic_15","title":"Môn thể thao yêu thích","sentence":"My favorite sport is football."},
+  {"topicId":"topic_15","title":"Tập thể dục","sentence":"I go jogging every morning."},
+  {"topicId":"topic_15","title":"Trận đấu","sentence":"Our team won the match yesterday."},
+  {"topicId":"topic_15","title":"Dụng cụ thể thao","sentence":"I need a new pair of running shoes."},
+  {"topicId":"topic_15","title":"Kế hoạch luyện tập","sentence":"I exercise three times a week."},
+
+  {"topicId":"topic_16","title":"Giới thiệu doanh nghiệp","sentence":"Our company provides software solutions."},
+  {"topicId":"topic_16","title":"Gặp gỡ đối tác","sentence":"It is a pleasure to meet you."},
+  {"topicId":"topic_16","title":"Đàm phán kinh doanh","sentence":"We would like to discuss the contract."},
+  {"topicId":"topic_16","title":"Thuyết trình sản phẩm","sentence":"Let me introduce our new product."},
+  {"topicId":"topic_16","title":"Kế hoạch kinh doanh","sentence":"We plan to expand our business next year."}
+]

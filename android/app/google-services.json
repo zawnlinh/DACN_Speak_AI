@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "660282770461",
+    "firebase_url": "https://speakai-71f81-default-rtdb.firebaseio.com",
+    "project_id": "speakai-71f81",
+    "storage_bucket": "speakai-71f81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660282770461:android:82463f7c63d767269532f4",
+        "android_client_info": {
+          "package_name": "com.example.speak_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "660282770461-940h1b3s5of6hltmkv1rr0a43elfaf8u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.speak_ai",
+            "certificate_hash": "10fbabd9643a23e11e175dc8e386e2676e2eb59f"
+          }
+        },
+        {
+          "client_id": "660282770461-bbm2kbv6lhqm9r2cmlvjrju1chn6bm6k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpTe9goOuvrrHB2F0zEFipCoIhwciRGdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "660282770461-bbm2kbv6lhqm9r2cmlvjrju1chn6bm6k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "660282770461-rhthink4kj0j3roqrpu1s7b5edf9r4jp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.speakAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
